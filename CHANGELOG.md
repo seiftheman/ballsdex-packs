@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Documentation site on Read the Docs with installation, command, configuration, upgrade,
+  and changelog pages.
+
 ## 2.4.0
 
 ### Added

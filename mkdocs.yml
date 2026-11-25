@@ -1,0 +1,68 @@
+site_name: ballsdex-packs
+site_url: https://ballsdex-packs.readthedocs.io/
+site_description: A complete pack collection and opening system for BallsDex 3.0+.
+site_author: Seif
+repo_url: https://github.com/seiftheman/ballsdex-packs
+repo_name: seiftheman/ballsdex-packs
+edit_uri: edit/main/docs/
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo-256.png
+  favicon: assets/logo.svg
+  font: false
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Commands: commands.md
+  - Configuration: configuration.md
+  - Upgrading: upgrading.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/seiftheman/ballsdex-packs
+      name: GitHub
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/Sagg5CejWX
+      name: Support server
+
+copyright: Built for BallsDex 3.0+ · MIT License

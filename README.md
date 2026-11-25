@@ -9,6 +9,10 @@
 Users can claim free packs (daily, weekly, or custom), open them for random collectibles,
 gift unopened packs to other users, and buy packs from a currency shop.
 
+## Documentation
+
+Full documentation is available at [ballsdex-packs.readthedocs.io](https://ballsdex-packs.readthedocs.io/).
+
 ## Requirements
 
 - BallsDex 3.0 or newer.
