@@ -6,21 +6,21 @@ hide:
 
 <div class="home-page">
 
-  <section class="hero">
+  <section class="hero reveal-section">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="hero-eyebrow">BallsDex 3.0+ · PostgreSQL</p>
-        <h1>Packs worth<br><span class="gradient-text">collecting.</span></h1>
-        <p class="hero-lede">
+        <p class="hero-eyebrow reveal-item">BallsDex 3.0+ · PostgreSQL</p>
+        <h1 class="reveal-item">Packs worth<br><span class="gradient-text">collecting.</span></h1>
+        <p class="hero-lede reveal-item">
           A complete pack collection and opening system for BallsDex.
           <strong>Claim free packs, run a currency shop, curate drop tables,</strong>
           and trade unopened packs — all with transactional, race-safe operations.
         </p>
-        <div class="hero-actions">
+        <div class="hero-actions reveal-item">
           <a class="md-button md-button--primary" href="installation/">Install v2.4.0</a>
           <a class="md-button" href="https://github.com/seiftheman/ballsdex-packs/releases">View releases</a>
         </div>
-        <div class="hero-stats">
+        <div class="hero-stats reveal-item">
           <div class="hero-stat"><strong>6</strong><span>Pack commands</span></div>
           <div class="hero-stat"><strong>100</strong><span>Packs per open</span></div>
           <div class="hero-stat"><strong>v2.4.0</strong><span>Current release</span></div>
@@ -54,9 +54,14 @@ hide:
         <div class="floating-tag two">Race-safe claims</div>
       </div>
     </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll to explore</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14m-6-6 6 6 6-6"/></svg>
+    </div>
   </section>
 
-  <div class="feature-strip">
+  <div class="feature-strip reveal-section">
     <span>Free claims</span>
     <span>Currency shop</span>
     <span>Curated pools</span>
@@ -65,13 +70,13 @@ hide:
     <span>PostgreSQL backed</span>
   </div>
 
-  <section class="home-section">
-    <p class="section-kicker">Feature set</p>
-    <h2>Everything a pack system needs.</h2>
-    <p class="section-lede">From simple daily claims to a full currency marketplace, the system stays flexible without sacrificing data integrity.</p>
+  <section class="home-section reveal-section">
+    <p class="section-kicker reveal-item">Feature set</p>
+    <h2 class="reveal-item">Everything a pack system needs.</h2>
+    <p class="section-lede reveal-item">From simple daily claims to a full currency marketplace, the system stays flexible without sacrificing data integrity.</p>
 
     <div class="feature-grid">
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
         </div>
@@ -80,7 +85,7 @@ hide:
         <span class="card-tag">Blank = shop-only</span>
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-1.5 11.5a2 2 0 0 1-2 1.5h-11a2 2 0 0 1-2-1.5L3 7Z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg>
         </div>
@@ -89,7 +94,7 @@ hide:
         <span class="card-tag">Stock &amp; limits</span>
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 21v-9"/></svg>
         </div>
@@ -98,7 +103,7 @@ hide:
         <span class="card-tag">Weighted pools</span>
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.7 3.2 8.1 7.5 9.5 4.3-1.4 7.5-4.8 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg>
         </div>
@@ -107,7 +112,7 @@ hide:
         <span class="card-tag">Race-safe</span>
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.2 6.8H21l-5.5 4 2.1 6.7-5.6-4.1L6.4 20.5l2.1-6.7-5.5-4h6.8L12 3Z"/></svg>
         </div>
@@ -116,7 +121,7 @@ hide:
         <span class="card-tag">Admin controlled</span>
       </article>
 
-      <article class="feature-card">
+      <article class="feature-card reveal-item">
         <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="10" cy="18" r="2" fill="currentColor" stroke="none"/></svg>
         </div>
@@ -126,7 +131,7 @@ hide:
       </article>
     </div>
 
-    <div class="release-band">
+    <div class="release-band reveal-item">
       <div>
         <h3>New in v2.4.0</h3>
         <p>A refreshed shop layout, clearer pack details, stable pagination, and the new ballsdex-packs identity.</p>
@@ -137,11 +142,11 @@ hide:
 
 </div>
 
-<div class="home-section home-quickstart" markdown>
+<div class="home-section home-quickstart reveal-section" markdown>
 
-## Quick start
+## Quick start { .reveal-item }
 
-Add the package to your BallsDex `config/extra.toml`:
+Add the package to your BallsDex `config/extra.toml`: { .reveal-item }
 
 ```toml
 [[ballsdex.packages]]

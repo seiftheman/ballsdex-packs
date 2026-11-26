@@ -6,6 +6,8 @@
 
 - Documentation site on Read the Docs with installation, command, configuration, upgrade,
   and changelog pages.
+- Alnaqeeb-style homepage entrance animations with staggered content reveals, a bouncing
+  scroll cue, and an animated navigation underline.
 
 ## 2.4.0
 
