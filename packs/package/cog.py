@@ -242,7 +242,7 @@ class PackCog(commands.GroupCog, name="pack"):
     @app_commands.autocomplete(type=type_autocomplete)
     @app_commands.describe(
         type="Type of the pack you want to open.",
-        amount="Amount of packs you want to open (1-100).",
+        amount="Amount of packs you want to open.",
     )
     @app_commands.checks.cooldown(1, 5, key=lambda i: i.user.id)
     async def open(
@@ -320,7 +320,7 @@ class PackCog(commands.GroupCog, name="pack"):
     @app_commands.describe(
         type="Type of the pack you want to give.",
         user="User you want to give packs to.",
-        amount="Amount of packs you want to give (1-100).",
+        amount="Amount of packs you want to give.",
     )
     @app_commands.checks.cooldown(1, 5, key=lambda i: i.user.id)
     async def give(

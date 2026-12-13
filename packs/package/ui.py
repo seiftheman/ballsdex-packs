@@ -52,10 +52,10 @@ def _stock_text(pack: Pack) -> str:
 
 def _status_text(pack: Pack) -> str:
     if not pack.available:
-        return "🔴 Unavailable"
+        return "Unavailable"
     if pack.stock is not None and pack.stock <= 5:
-        return "🟠 Low stock"
-    return "🟢 Available"
+        return "Low stock"
+    return "Available"
 
 
 def _accent_colour(pack: Pack) -> discord.Colour:
@@ -90,7 +90,7 @@ def _option_description(pack: Pack, bot: BallsDexBot) -> str:
 class BuyModal(Modal):
     amount = ui.TextInput(
         label="Quantity",
-        placeholder="How many packs? (1–100)",
+        placeholder="How many packs? (1 to 100)",
         default="1",
         min_length=1,
         max_length=3,
@@ -200,7 +200,6 @@ class BuyButton(ui.Button):
         super().__init__(
             style=discord.ButtonStyle.success,
             label="Buy Pack",
-            emoji="🛒",
             custom_id="pack_shop_buy",
         )
 
